@@ -36,9 +36,8 @@ const CONFIG = {
 
   // Market IDs (keccak256 of market name)
   marketIds: {
-    'H100-PERP': '0x2bc0c3f3ef82289c7da8a9335c83ea4f2b5b8bd62b67c4f4e0dba00b304c2937', // ACTIVE: H100 GPU perpetual
-    'ETH-PERP-V2': '0x385badc5603eb47056a6bdcd6ac81a50df49d7a4e8a7451405e580bd12087a28', // Deprecated
-    'ETH-PERP': '0x352291f10e3a0d4a9f7beb3b623eac0b06f735c95170f956bc68b2f8b504a35d', // Deprecated test market
+    'H100-PERP': '0x2bc0c3f3ef82289c7da8a9335c83ea4f2b5b8bd62b67c4f4e0dba00b304c2937'// ACTIVE: H100 GPU perpetual
+    
   },
 
   // Indexer settings
@@ -57,20 +56,7 @@ const MARKETS = [
     vammAddress: CONFIG.contracts.vammProxy,
     active: true,
   },
-  {
-    id: CONFIG.marketIds['ETH-PERP-V2'],
-    name: 'ETH-PERP-V2',
-    displayName: 'H100 GPU',
-    vammAddress: CONFIG.contracts.vammProxy,
-    active: true,
-  },
-  {
-    id: CONFIG.marketIds['ETH-PERP'],
-    name: 'ETH-PERP',
-    displayName: 'Test Market [OLD]',
-    vammAddress: CONFIG.contracts.vammProxyOld,
-    active: false, // Skip deprecated markets
-  },
+  
 ];
 
 // ==================== ABIs ====================
