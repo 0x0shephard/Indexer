@@ -29,16 +29,16 @@ const CONFIG = {
 
   // Contracts (Sepolia)
   contracts: {
-    vammProxy: '0x81C40Fb63dFBa1C7d6C32b7a23fc25bd2E6bE3Cc',
-    vammProxyOld: '0xd5d946Fc7c41C1AD7C0aC1BdfDCE53FE0a860204',
-    oracle: '0x0Ed715b613E19028eB9e5b06cc696B45C7d4D1F9',
+    vammProxy: '0xF7210ccC245323258CC15e0Ca094eBbe2DC2CD85', // ACTIVE: H100-PERP vAMM
+    vammProxyOld: '0xF8908F7B4a1AaaD69bF0667FA83f85D3d0052739', // Old vAMM (deprecated)
+    oracle: '0x3cA2Da03e4b6dB8fe5a24c22Cf5EB2A34B59cbad', // ACTIVE: H100 GPU oracle
   },
 
   // Market IDs (keccak256 of market name)
   marketIds: {
-    'H100-PERP': '0x1a9c55d7e8e99e4e5e6b6f5c7a4e9e8f6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f0',
-    'ETH-PERP-V2': '0x2b8d66e7f9f88f5f6f7c8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b',
-    'ETH-PERP': '0x3c9e77f8g0g99g6g7g8d9f0g1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0c',
+    'H100-PERP': '0x2bc0c3f3ef82289c7da8a9335c83ea4f2b5b8bd62b67c4f4e0dba00b304c2937', // ACTIVE: H100 GPU perpetual
+    'ETH-PERP-V2': '0x385badc5603eb47056a6bdcd6ac81a50df49d7a4e8a7451405e580bd12087a28', // Deprecated
+    'ETH-PERP': '0x352291f10e3a0d4a9f7beb3b623eac0b06f735c95170f956bc68b2f8b504a35d', // Deprecated test market
   },
 
   // Indexer settings
